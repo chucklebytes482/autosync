@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoSync</string>
+    <string name="action_cancel">Batal</string>
+    <string name="offline">Tidak tersambung ke internet.</string>
+    <string name="connecting">Menyambungkan…</string>
+    <string name="connect_drive">Sambungkan Google Drive</string>
+    <string name="disconnect_named">Putuskan %1$s</string>
+    <string name="disconnect_title">Putuskan akun?</string>
+    <string name="disconnect_body">%1$s dihapus dari repo. File remote dan hasil unduhan tidak berubah.</string>
+    <string name="disconnect_action">Putuskan</string>
+    <string name="kind_folder">Folder</string>
+    <string name="location_fmt">Lokasi: %1$s</string>
+    <string name="need_all_files">Daftar folder butuh izin Akses semua file.</string>
+    <string name="grant_all_files">Buka izin Akses semua file</string>
+    <string name="device_empty">Belum ada folder di documents.</string>
+    <string name="sync_now_named">Sinkron sekarang %1$s</string>
+    <string name="weekly_schedule_enable_named">Jadwalkan %1$s mingguan</string>
+    <string name="weekly_schedule_disable_named">Matikan jadwal mingguan %1$s</string>
+    <string name="weekly_schedule_on">Jadwal mingguan %1$s aktif.</string>
+    <string name="weekly_schedule_off">Jadwal mingguan %1$s mati.</string>
+    <string name="mirror_to_drive">Mirror ke Drive</string>
+    <string name="sync_progress_percent">Sinkronisasi %1$d%%</string>
+    <string name="sync_percent_value">%1$d%%</string>
+    <string name="guide_title">Web panduan</string>
+    <string name="guide_desc">Buka panduan repo di browser.</string>
+    <string name="guide_open_desc">Buka web panduan</string>
+    <string name="folder_cannot_load">Folder tidak bisa dimuat.</string>
+    <string name="remote_op_failed">Operasi remote gagal.</string>
+    <string name="drive_account_read_failed">Gagal membaca akun Google Drive.</string>
+    <string name="account_disconnected">Akun %1$s diputus. Folder lokal tidak dihapus.</string>
+    <string name="activity_missing">Activity tidak tersedia untuk otorisasi Google.</string>
+    <string name="drive_auth_cancelled">Otorisasi Google Drive dibatalkan atau gagal.</string>
+    <string name="drive_empty_title">Auto-Sync Google Drive</string>
+    <string name="drive_empty_desc">Hubungkan akun Google untuk mencerminkan folder perangkat ke Drive secara otomatis.</string>
+</resources>

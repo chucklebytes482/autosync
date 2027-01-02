@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon kalender penjadwalan mingguan (geometris sederhana, gaya garis ikon lain) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="16"
+        android:strokeLineCap="round"
+        android:pathData="M64,56h128a16,16 0,0 1,16 16v120a16,16 0,0 1,-16 16H64a16,16 0,0 1,-16 -16V72a16,16 0,0 1,16 -16Z M48,104h160 M88,40v32 M168,40v32" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M80,144m-9,0a9,9 0,1 0,18 0a9,9 0,1 0,-18 0 M128,144m-9,0a9,9 0,1 0,18 0a9,9 0,1 0,-18 0 M176,144m-9,0a9,9 0,1 0,18 0a9,9 0,1 0,-18 0 M80,176m-9,0a9,9 0,1 0,18 0a9,9 0,1 0,-18 0 M128,176m-9,0a9,9 0,1 0,18 0a9,9 0,1 0,-18 0" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Token netral runee.fun (plan/brand/tokens.json); warna Compose di ui/theme/Color.kt. -->
+    <color name="launcher_background">#FFFFFFFF</color>
+    <color name="window_background_light">#FFFFFFFF</color>
+    <color name="window_background_dark">#FF121417</color>
+</resources>

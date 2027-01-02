@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoSync</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="offline">No internet connection.</string>
+    <string name="connecting">Connecting…</string>
+    <string name="connect_drive">Connect Google Drive</string>
+    <string name="disconnect_named">Disconnect %1$s</string>
+    <string name="disconnect_title">Disconnect account?</string>
+    <string name="disconnect_body">%1$s was removed from repo. Remote files and downloads are unchanged.</string>
+    <string name="disconnect_action">Disconnect</string>
+    <string name="kind_folder">Folder</string>
+    <string name="location_fmt">Location: %1$s</string>
+    <string name="need_all_files">Listing folders needs All files access.</string>
+    <string name="grant_all_files">Open All files access</string>
+    <string name="device_empty">No folders in documents yet.</string>
+    <string name="sync_now_named">Sync %1$s now</string>
+    <string name="weekly_schedule_enable_named">Schedule %1$s weekly</string>
+    <string name="weekly_schedule_disable_named">Turn off weekly schedule for %1$s</string>
+    <string name="weekly_schedule_on">Weekly schedule on for %1$s.</string>
+    <string name="weekly_schedule_off">Weekly schedule off for %1$s.</string>
+    <string name="mirror_to_drive">Mirror to Drive</string>
+    <string name="sync_progress_percent">Syncing %1$d%%</string>
+    <string name="sync_percent_value">%1$d%%</string>
+    <string name="guide_title">Guide website</string>
+    <string name="guide_desc">Open the repo guide in your browser.</string>
+    <string name="guide_open_desc">Open guide website</string>
+    <string name="folder_cannot_load">The folder can’t be loaded.</string>
+    <string name="remote_op_failed">The remote operation failed.</string>
+    <string name="drive_account_read_failed">Failed to read the Google Drive account.</string>
+    <string name="account_disconnected">Account %1$s disconnected. Local folders were not deleted.</string>
+    <string name="activity_missing">The activity is unavailable for Google authorization.</string>
+    <string name="drive_auth_cancelled">Google Drive authorization was cancelled or failed.</string>
+    <string name="drive_empty_title">Google Drive Auto-Sync</string>
+    <string name="drive_empty_desc">Connect your Google account to automatically mirror device folders to Drive.</string>
+</resources>
